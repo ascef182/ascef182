@@ -26,6 +26,7 @@ Languages: Portuguese (native), English (advanced), Spanish (conversational).
 
 | Project | What it shows |
 |---|---|
+| **[OpsMind](https://github.com/ascef182/opsmind)** · operations and sales platform with an AI agent | TypeScript monorepo (NestJS, Next.js), Postgres RLS + pgvector RAG, Claude tool-calling agent with 21 tools, ~1,360 tests and an AI eval suite including prompt injection |
 | **[Bladiq](https://github.com/ascef182/aparatus-barber)** · booking and payments for beauty businesses | Multi-tenant isolation in three layers (Prisma, Postgres RLS, composite keys), Stripe Billing and Connect with idempotent webhooks, Vitest + Playwright, CI with CodeQL |
 | **[DrAgenda](https://github.com/ascef182/drAgenda)** · practice management for clinics | Multi-tenant SaaS, scheduling with conflict prevention, Stripe subscriptions, Drizzle ORM |
 | **[Finance AI](https://github.com/ascef182/finance-ai)** · personal finance with AI reports | Next.js 16, Prisma, AI-generated reports behind a Stripe paywall, security hardening |
