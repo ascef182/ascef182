@@ -18,6 +18,7 @@ WhatsApp AI agents and custom apps for real clients.
 **What I'm looking for**
 
 - A full-time role on a product or engineering team in São Paulo, on-site or hybrid. I want to learn how a large team ships every day.
+- Full-time roles abroad, on-site with relocation or remote, on backend and full stack teams.
 - Full-time or part-time work with agencies, in Brazil or abroad (remote).
 
 Languages: Portuguese (native), English (advanced), Spanish (conversational).
@@ -27,7 +28,9 @@ Languages: Portuguese (native), English (advanced), Spanish (conversational).
 | Project | What it shows |
 |---|---|
 | **[OpsMind](https://github.com/ascef182/opsmind)** · operations and sales platform with an AI agent | TypeScript monorepo (NestJS, Next.js), Postgres RLS + pgvector RAG, Claude tool-calling agent with 21 tools, ~1,360 tests and an AI eval suite including prompt injection |
-| **[Bladiq](https://github.com/ascef182/aparatus-barber)** · booking and payments for beauty businesses | Multi-tenant isolation in three layers (Prisma, Postgres RLS, composite keys), Stripe Billing and Connect with idempotent webhooks, Vitest + Playwright, CI with CodeQL |
+| **[Bladiq](https://github.com/ascef182/bladiq)** · booking and payments for beauty businesses | Multi-tenant isolation in three layers (Prisma, Postgres RLS, composite keys), Stripe Billing and Connect with idempotent webhooks, Vitest + Playwright, CI with CodeQL |
+| **[Toca](https://github.com/ascef182/toca-nfc-platform)** · NFC/QR tags SaaS | Stripe subscriptions and orders with idempotent webhooks, Cloudflare Workers edge redirect, Postgres RLS, Terraform on GCP |
+| **[GymMate AI](https://github.com/ascef182/gymate-ai-api)** · workout app with an AI trainer | Fastify REST API with OpenAPI and Zod, LLM tool calling, Next.js client ([web](https://github.com/ascef182/gymate-ai-web)), Docker, CI |
 | **[DrAgenda](https://github.com/ascef182/drAgenda)** · practice management for clinics | Multi-tenant SaaS, scheduling with conflict prevention, Stripe subscriptions, Drizzle ORM |
 | **[Finance AI](https://github.com/ascef182/finance-ai)** · personal finance with AI reports | Next.js 16, Prisma, AI-generated reports behind a Stripe paywall, security hardening |
 | **[Employee Service](https://github.com/ascef182/employee-service)** · REST API in Java | Spring Boot, unit tests, clean step-by-step design |
